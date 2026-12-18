@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "lint": "oxlint && cd ../shared && oxlint",
-    "test": "node --test 'api/**/*.test.js' 'image-resizer/**/*.test.js' 'renderer/**/*.test.js' '../shared/**/*.test.js'",
+    "test": "node --import ./scripts/test-env.js --test 'api/**/*.test.js' 'image-resizer/**/*.test.js' 'renderer/**/*.test.js' '../shared/**/*.test.js'",
     "build": "yarn build:api && yarn build:image-resizer && yarn build:renderer",
     "build:api": "api/scripts/build.sh",
     "build:image-resizer": "image-resizer/scripts/build.sh",
