@@ -5,7 +5,7 @@
 // edits autosave on a 1.5s debounce; a mono status chip in the header rail shows
 // "Unsaved" → "Saving…" → "Saved · Ns ago" live. ⌘S (or Ctrl+S) flushes immediately.
 import { useCallback, useEffect, useReducer, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router';
 import { ArrowLeft, ExternalLink, Upload } from 'lucide-react';
 import { toast } from 'sonner';
 

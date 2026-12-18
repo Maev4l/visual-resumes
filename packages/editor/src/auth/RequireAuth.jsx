@@ -1,7 +1,7 @@
 // Route guard. Sends unauthenticated users to /login (a visible "Continue with Google"
 // page) rather than auto-firing signInWithRedirect from here — the explicit gesture
 // surfaces config/OAuth failures as a visible button instead of a stalled blank screen.
-import { Navigate } from 'react-router-dom';
+import { Navigate } from 'react-router';
 import { useAuth } from './useAuth.js';
 
 const RequireAuth = ({ children }) => {

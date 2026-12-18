@@ -3,7 +3,7 @@
 // metadata + CTA on the right. Arrow keys cycle templates without closing so
 // the user can compare side-by-side without reopening the modal each time.
 import { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { TEMPLATES } from '@/templates';
 import {
   Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription,

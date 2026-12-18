@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite';
+import { defineConfig, searchForWorkspaceRoot } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import fs from 'node:fs';
@@ -29,6 +29,18 @@ export default defineConfig({
     port: 5178,
     host: true,
     strictPort: true,
+    // The @shared and @templates aliases point at sibling packages, outside this
+    // project's root. Vite only serves (and, under Vitest, loads) files from allowed
+    // folders, and refuses `?raw` imports from anywhere else, which would break the
+    // template imports in src/templates.js. Setting `allow` replaces Vite's default,
+    // so the workspace root is listed again to keep the editor's own files served.
+    fs: {
+      allow: [
+        searchForWorkspaceRoot(process.cwd()),
+        path.resolve(__dirname, '../shared'),
+        path.resolve(__dirname, '../templates'),
+      ],
+    },
     ...(apiTarget && {
       proxy: {
         '/api': { target: apiTarget, changeOrigin: true, secure: true },

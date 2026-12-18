@@ -9,7 +9,7 @@
 // URL toggles:
 //  - ?picture=true → include the photo (default: hidden to match the published HTML)
 import { useEffect, useState } from 'react';
-import { useParams, useSearchParams } from 'react-router-dom';
+import { useParams, useSearchParams } from 'react-router';
 import { api } from '@/api/client';
 import { renderPreviewHtml } from '@/preview-renderer';
 import { PREVIEW_CHANNEL } from '@/editor/useBroadcastPreview';

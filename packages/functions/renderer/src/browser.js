@@ -13,11 +13,15 @@ const CHROMIUM_PACK_DIR = process.env.CHROMIUM_PACK_DIR ?? '/opt/chromium';
  * The caller is responsible for closing pages; `close()` is only used from a SIGTERM handler or tests.
  */
 export const launchBrowser = async () => {
-  if (cached?.browser?.isConnected?.()) return cached;
+  // `connected` is a getter: puppeteer 25 removed the old `isConnected()` method, and an
+  // optional call on it would silently return undefined, relaunching Chromium on every
+  // render instead of reusing the warm browser.
+  if (cached?.browser?.connected) return cached;
 
+  // No defaultViewport: @sparticuz/chromium no longer exports one, and the PDF size comes
+  // from page.pdf({ format }) and each template's @page rule, not from the viewport.
   const browser = await puppeteer.launch({
     args: [...chromium.args, '--disable-gpu', '--disable-dev-shm-usage'],
-    defaultViewport: chromium.defaultViewport,
     executablePath: await chromium.executablePath(CHROMIUM_PACK_DIR),
     headless: true,
   });

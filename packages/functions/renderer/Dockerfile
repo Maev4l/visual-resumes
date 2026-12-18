@@ -13,7 +13,7 @@ FROM public.ecr.aws/lambda/nodejs:24 AS deps
 WORKDIR /build
 
 # Keep in sync with package.runtime.json @sparticuz/chromium-min version.
-ARG CHROMIUM_VERSION=143.0.4
+ARG CHROMIUM_VERSION=158.0.1
 
 COPY package.runtime.json package.json
 RUN npm install --omit=dev --no-audit --no-fund --no-package-lock

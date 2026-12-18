@@ -3,7 +3,7 @@
 // Modal state is owned here so arrow-key cycling inside the modal can mutate
 // it directly via onTemplateChange.
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { ArrowLeft } from 'lucide-react';
 
 import { TEMPLATES } from '@/templates';

@@ -14,22 +14,22 @@
     "push-renderer": "renderer/scripts/push.sh $(aws sts get-caller-identity --query Account --output text) $(aws configure get region)"
   },
   "dependencies": {
-    "@aws-sdk/client-cloudfront": "3.712.0",
-    "@aws-sdk/client-s3": "3.712.0",
-    "@aws-sdk/s3-request-presigner": "3.712.0",
-    "@hono/node-server": "2.0.4",
-    "@sparticuz/chromium-min": "143.0.4",
-    "ajv": "8.17.1",
+    "@aws-sdk/client-cloudfront": "3.1192.0",
+    "@aws-sdk/client-s3": "3.1192.0",
+    "@aws-sdk/s3-request-presigner": "3.1192.0",
+    "@hono/node-server": "2.1.6",
+    "@sparticuz/chromium-min": "158.0.1",
+    "ajv": "8.18.0",
     "ajv-formats": "3.0.1",
-    "hono": "4.12.23",
-    "nanoid": "5.0.9",
-    "puppeteer-core": "24.34.0",
-    "sharp": "0.33.5",
+    "hono": "4.13.16",
+    "nanoid": "5.1.16",
+    "puppeteer-core": "26.3.0",
+    "sharp": "0.35.5",
     "ulid": "2.4.0"
   },
   "devDependencies": {
     "aws-sdk-client-mock": "4.1.0",
-    "esbuild": "0.24.2",
+    "esbuild": "0.25.0",
     "oxlint": "1.71.0"
   }
 }

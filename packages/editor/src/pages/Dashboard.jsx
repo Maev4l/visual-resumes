@@ -3,7 +3,7 @@
 // serif title, metadata margin notes in small-caps mono, oxblood dot + mono label
 // for published status. Actions live in a ghost dropdown so the card stays calm.
 import { useCallback, useEffect, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router';
 import dayjs from 'dayjs';
 import { toast } from 'sonner';
 import { Plus, ExternalLink, MoreVertical } from 'lucide-react';

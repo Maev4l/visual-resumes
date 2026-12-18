@@ -3,7 +3,7 @@
 // from the URL automatically on load, so no dedicated callback route is needed
 // (this also avoids CloudFront SPA-fallback pain on a deep route that S3 can't serve).
 import { lazy, Suspense } from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route } from 'react-router';
 import { AuthProvider } from '@/auth/AuthProvider';
 import RequireAuth from '@/auth/RequireAuth';
 import Login from '@/pages/Login';

@@ -3,7 +3,7 @@
 // ink border and the oxblood "Selected" chip. Inputs sit on the canvas without
 // shadcn Card chrome.
 import { useState } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import { toast } from 'sonner';
 import { ArrowLeft } from 'lucide-react';
 

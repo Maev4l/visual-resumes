@@ -9,8 +9,8 @@
   },
   "dependencies": {
     "dayjs": "1.11.13",
-    "handlebars": "4.7.8",
-    "markdown-it": "14.1.0"
+    "handlebars": "4.7.10",
+    "markdown-it": "14.3.3"
   },
   "devDependencies": {
     "oxlint": "1.71.0"

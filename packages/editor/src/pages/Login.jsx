@@ -3,7 +3,7 @@
 // restrained Google button card. Background: cream with a faint diagonal rule pattern
 // so the canvas has texture without competing with the type.
 import { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { Hub } from 'aws-amplify/utils';
 import { useAuth } from '@/auth/useAuth';
 import { Button } from '@/components/ui/button';

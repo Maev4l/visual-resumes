@@ -1,6 +1,6 @@
 // Generic 404 fallback for the SPA. Intentionally unauthenticated so stale bookmarks
 // don't bounce users through the Hosted-UI redirect loop before showing an error.
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import Page from '@/components/editorial/Page';
 import RuleLine from '@/components/editorial/RuleLine';
 import MetaChip from '@/components/editorial/MetaChip';
